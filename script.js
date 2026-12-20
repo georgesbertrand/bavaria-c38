@@ -22,7 +22,7 @@ const PHOTOS_PERSONNELLES = [
   
   { fichier:'cabine_avant_sommier.jpg', fr:'Cabine avant sommier', en:'bed base' },
     { fichier:'chambre3.jpg', fr:'2eme chambre arrière', en:'2nd rear bedroom' },
-  { fichier:'carre.jpg', fr:'Carrré', en:'Saloon' },
+  { fichier:'carre.jpg', fr:'Carré', en:'Saloon' },
 
   { fichier:'cockpit.jpg', fr:'Cockpit', en:'Cockpit' }, 
   { fichier:'cuisiniere.jpg', fr:'Cuisinière', en:'Stove' },
