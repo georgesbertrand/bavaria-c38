@@ -29,7 +29,7 @@ const PHOTOS_PERSONNELLES = [
   { fichier:'descente.jpg', fr:'Descente', en:'stairs' },
 
   { fichier:'lavabo.jpg', fr:'Lavabo', en:'Sink' },  
-  { fichier:'moteur.jpg', fr:'Moteur Yanmar', en:'Yanmar Engine' },
+  { fichier:'moteur.jpg', fr:'Moteur Yanmar 3YM30AE', en:'Yanmar 3YM30AE Engine' },
 
   { fichier:'toilette.jpg', fr:'Toilette et douche', en:'Toilet and shower' },
   { fichier:'vhf.jpg', fr:'VHF B&G V60 AIS', en:'VHF B&G V60 AIS' },
